@@ -2,6 +2,14 @@ When coming up with a theme for this level, I wanted a level that had a stone th
 
 To make this theme feasible, I went looking for a bunch of wads on https://www.quaddicted.com/files/wads/, after which, I created my own wad using wads that I found on the site, which info can be found on the credits page of the wiki.
 
+## My Custom Wad
+
+![Wads/Textures I Like](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(147).png)
+
+## Textures That Inspired My Theme
+
+![Main Inspiration Textures](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(148).png)
+
 After finding my wads and textures, I then contemplated on the logic and reason for why the theme of the level is the way it is, and here were some of the questions and answers I came up with:
 
 _**Where is this place in the world?** I would say its probably in a small rural town in the middle of nowhere, where information and news does not spread so easily, which is why the demons were able to overrun the cathedral so easily and without raising too much attention._
