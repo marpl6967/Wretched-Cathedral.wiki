@@ -16,7 +16,7 @@ _**Where is this place in the world?** I would say its probably in a small rural
 
 _**What is about to happen?** The player is about to go into that cathedral, kill all the demons inside, and uncover what happened here to cause the demons to be inside of the cathedral._
 
-**_Where is the toilet?** The layout of the cathedral is what a normal cathedral would be sued for, chairs for praying, rooms for baptisms, confession booths, etc... The only difference is that the chasm underneath has ancient demonic ruins and sacrifice chambers and other oddities._
+_**Where is the toilet?** The layout of the cathedral is what a normal cathedral would be sued for, chairs for praying, rooms for baptisms, confession booths, etc... The only difference is that the chasm underneath has ancient demonic ruins and sacrifice chambers and other oddities._
 
 _**Who’s really in control here?** The head priest and the demons._
 
