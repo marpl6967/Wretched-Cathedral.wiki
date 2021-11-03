@@ -18,6 +18,6 @@ _**What is about to happen?** The player is about to go into that cathedral, kil
 
 **_Where is the toilet?** The layout of the cathedral is what a normal cathedral would be sued for, chairs for praying, rooms for baptisms, confession booths, etc... The only difference is that the chasm underneath has ancient demonic ruins and sacrifice chambers and other oddities._
 
-**_Who’s really in control here? **The head priest and the demons._
+_**Who’s really in control here?** The head priest and the demons._
 
 _**What here is not what it appears to be?** Well, it turns out that the head priest of the cathedral had turned to satanic worship, and hungry for power, made a deal to become an all powerful monster and open a portal within the human realm to the demon world._
