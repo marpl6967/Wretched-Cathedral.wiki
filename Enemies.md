@@ -16,7 +16,7 @@ The Death Knight and Zombie are my choice for melee attackers, as on their own t
 
 ![Melee](https://github.com/marpl6967/Single-Player-Proto/blob/main/Death_Knight.PNG.png)
 
-Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Zombie.
+Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Zombie_Q1.
 
 Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Death_Knight.
 
@@ -26,13 +26,13 @@ The Enforcers is my choice for a ranged enemy in my level. Annoying from a dista
 
 ![Ranged](https://github.com/marpl6967/Single-Player-Proto/blob/main/Enforcer.PNG.png)
 
-Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Enforcer.
+Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Enforcer_Q1.
 
 # Heavy:
 
 The Fiend is my choice for a heavy enemy in my level. Very Fast and with a good array of melee and ranged attacks, I will use him sparingly in my level, and only a minuscule amount of times will he be accompanied with other enemies. He is hard, and needs to be used wisely in my design.
 
-![Heavy](https://github.com/marpl6967/Single-Player-Proto/blob/main/Fiend.PNG.png)
+![Heavy](https://github.com/marpl6967/Single-Player-Proto/blob/main/Fiend.png)
 
 Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Fiend.
 
@@ -40,6 +40,6 @@ Link to the wiki info on this enemy can be found here: https://quake.fandom.com/
 
 The Shambler would make a perfect boss for the final area in my map. Not only does it have a boatload of health to make the fight last long, but it also has a melee and ranged attack, making the combat against it in the final room very tricky.
 
-![Boss](https://github.com/marpl6967/Single-Player-Proto/blob/main/Shambler.PNG.png)
+![Boss](https://github.com/marpl6967/Single-Player-Proto/blob/main/Shambler.png)
 
 Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Shambler.
