@@ -16,7 +16,7 @@ The Death Knight and Zombie are my choice for melee attackers, as on their own t
 
 ![Melee](https://github.com/marpl6967/Single-Player-Proto/blob/main/Death_Knight.PNG.png)
 
-Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Zombie_Q1.
+Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Zombie_(Q1)
 
 Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Death_Knight.
 
@@ -26,7 +26,7 @@ The Enforcers is my choice for a ranged enemy in my level. Annoying from a dista
 
 ![Ranged](https://github.com/marpl6967/Single-Player-Proto/blob/main/Enforcer.PNG.png)
 
-Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Enforcer_Q1.
+Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Enforcer_(Q1).
 
 # Heavy:
 
