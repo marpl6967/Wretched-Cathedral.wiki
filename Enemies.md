@@ -32,7 +32,7 @@ Link to the wiki info on this enemy can be found here: https://quake.fandom.com/
 
 The Fiend is my choice for a heavy enemy in my level. Very Fast and with a good array of melee and ranged attacks, I will use him sparingly in my level, and only a minuscule amount of times will he be accompanied with other enemies. He is hard, and needs to be used wisely in my design.
 
-![Heavy](https://github.com/marpl6967/Single-Player-Proto/blob/main/Fiend.png)
+![Heavy](https://github.com/marpl6967/Single-Player-Proto/blob/main/Fiend_1.png)
 
 Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Fiend.
 
