@@ -17,6 +17,7 @@ The Death Knight and Zombie are my choice for melee attackers, as on their own t
 ![Melee](https://github.com/marpl6967/Single-Player-Proto/blob/main/Death_Knight.PNG.png)
 
 Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Zombie.
+
 Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Death_Knight.
 
 # Ranged:
