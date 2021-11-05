@@ -2,10 +2,19 @@ I chose the following enemies to serve as enemy types within my level:
 
 # Swarmer:
 
+The Spawn is my choice for a swarm enemy in the level. A lot of them cause a hassle, and I read they are the most aggravating enemy in groups. So naturally, I am going to group them in one or two subsections in some areas to really ramp up difficulty for that subsection.
+
 # Melee:
+
+The Death Knight and Zombie are my choice for melee attackers, as on their own they should prove to be a bit challenging to the player in close encounter sections, like the ruins.
 
 # Ranged:
 
+The Enforcers is my choice for a ranged enemy in my level. Annoying from a distance, but it has little enough health that getting rid of them won't be too much of a hassle on their own. Keep the player on their toes from afar.
+
 # Heavy:
 
-# Boss:
+The Fiend is my choice for a heavy enemy in my level. Very Fast and with a good array of melee and ranged attacks, I will use him sparingly in my level, and only a minuscule amount of times will he be accompanied with other enemies. He is hard, and needs to be used wisely in my design.
+
+# Boss: 
+The Shambler would make a perfect boss for the final area in my map. Not only does it have a boatload of health to make the fight last long, but it also has a melee and ranged attack, making the combat against it in the final room very tricky.
