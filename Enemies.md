@@ -4,6 +4,10 @@ I chose the following enemies to serve as enemy types within my level:
 
 The Spawn is my choice for a swarm enemy in the level. A lot of them cause a hassle, and I read they are the most aggravating enemy in groups. So naturally, I am going to group them in one or two subsections in some areas to really ramp up difficulty for that subsection.
 
+![Swarmer](https://github.com/marpl6967/Single-Player-Proto/blob/main/Spawn.PNG.png)
+
+Link to the wiki info on this enemy can be found here: https://quake.fandom.com/wiki/Spawn.
+
 # Melee:
 
 The Death Knight and Zombie are my choice for melee attackers, as on their own they should prove to be a bit challenging to the player in close encounter sections, like the ruins.
