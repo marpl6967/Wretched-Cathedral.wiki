@@ -3,15 +3,43 @@ Using my theme for my areas that will be used in my level and be represented on 
 
 # 1. Cathedral Courtyard
 
+## Narrative:
+
+## Gameplay:
+
 # 2. Cathedral Interior
+
+## Narrative:
+
+## Gameplay:
 
 # 3. Cathedral Tunnel
 
+## Narrative:
+
+## Gameplay:
+
 # 4. Ravine
+
+## Narrative:
+
+## Gameplay:
 
 # 5. Fortified Ruins
 
+## Narrative:
+
+## Gameplay:
+
 # 6. Overrun Ruins
 
+## Narrative:
+
+## Gameplay:
+
 # 7. Satanic Inner Sanctum
+
+## Narrative:
+
+## Gameplay:
 
