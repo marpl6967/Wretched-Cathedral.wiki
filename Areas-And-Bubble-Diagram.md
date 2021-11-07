@@ -20,8 +20,10 @@ This part of the level introduces the player to the first set of melee enemies. 
 # 3. Cathedral Tunnel
 
 ## Narrative:
+You travel through a small, claustrophobic tunnel system, and as you fight more undead, you start seeing some with more dangerous looking gear, almost hellish in its design. The walls of the cave then start to have bricks and bricks sticking out of them to your surprise, and makes you wonder what the cathedral was built over, as you exit the tunnels.
 
 ## Gameplay:
+This is when the player is introduced to the second type of melee enemy, the death knight. Two are in the tunnel section maximum, and between them are a bunch of zombies. Each death knight is in their own little large section of the tunnel, away from the zombies so as to not create a unfair situation of swarming in the player. The tunnel system is also narrow in length, forcing the player to have to fight in tight close quarters, which is the death knight and zombies specialty, making it difficult along with all the debris inside the cave.
 
 # 4. Ravine
 
