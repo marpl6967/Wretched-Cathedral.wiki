@@ -36,14 +36,18 @@ This is where the player is introduced to ranged enemies, although not right awa
 # 5. Fortified Ruins
 
 ## Narrative:
+Since most of the other ways on the main cliff part of the chasm are closed of to you, you decide to head east towards the left hand ruins in the chasm. As you explore, you encounter more monsters, even the frightening Fiend, as well as uncover what happened here. Barricades set out in strategic points with holy crosses scattering the place, all fallen down or turned upside down now. You see torture devices and bodies of dead priests and religious followers, and as you reach the end of the ruins, you see a body with a key and a message. The message states the the head priest had gone to the other temple on the other side of the ruins, and had not been seen since, and that they were going to mount a surprise siege that the head priest had planned. Obviously, it did not work out. 
 
 ## Gameplay:
+This area will be where we start combining the previous enemy types, some rooms will have melee zombies and ranged enforcers, others enforcers and a death knight or two. This is also where we introduce the swarmer, aka the spawns. These guys will only have a room to themselves first, depending on how difficult they are, this may change. Towards the end of this area, there will be an intro to the heavy enemy as a miniboss thing, the fiend, and depending on how hard he is on his own, I may add more enemies in the room with him, to boost difficulty.
 
 # 6. Overrun Ruins
 
 ## Narrative:
+As you explore the now open ruins on the other side of the chasm, you find it filled to the brim with monsters. Along the way, you find journal entries from the head priest, showing a susceptibility to the demonic powers infesting the area. As you continue onwards, you see more tortured and dead followers and religious figures, and more strange and demonic architecture. At the end, you fight a large monster and find the key to the main ruin in the center of the chasm, along with one final note, showing a deranged head priest talking about power and becoming whole again. It does not bode well. 
 
 ## Gameplay:
+This area will be the testing the player in a multitude of things and using combinatorial patterns of enemies, such as different mixes in rooms between the ranged, swarm, melee, and one or two heavy enemies. There will also be a lot of pickups like armor and ammo in store rooms away from the beaten path, to give players a better advantage. It will also be very maze like and have lots of inclines declines inside room and ways to room, like the daedric ruins in Morrowind.
 
 # 7. Satanic Inner Sanctum
 
