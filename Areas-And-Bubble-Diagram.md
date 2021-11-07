@@ -25,11 +25,13 @@ You travel through a small, claustrophobic tunnel system, and as you fight more 
 ## Gameplay:
 This is when the player is introduced to the second type of melee enemy, the death knight. Two are in the tunnel section maximum, and between them are a bunch of zombies. Each death knight is in their own little large section of the tunnel, away from the zombies so as to not create a unfair situation of swarming in the player. The tunnel system is also narrow in length, forcing the player to have to fight in tight close quarters, which is the death knight and zombies specialty, making it difficult along with all the debris inside the cave.
 
-# 4. Ravine
+# 4. Chasm
 
 ## Narrative:
+Here, you see it all, a chasm, filled with ledges and cliffs. High and low, with many natural formations, bridges running all over them, some wooden, some stone and ornate, as if there for a long time. Most noticeably though, you see three ruins, all satanic, and all locked, except the one at the far right, with a noticeably open entrance. You see the way to cross, and some strange soldiers holding weaponry, and as you approach, they attack. Clearly, they are enemies, and tied to these evil ruins, perhaps some for of devil worshippers. But the worst art is, you realize that the cathedral was probably attacked by the creatures in these ruins, and pray that there were survivors.
 
 ## Gameplay:
+This is where the player is introduced to ranged enemies, although not right away after leaving the tunnels. The player will cross many bridges to some cliffs raised in the middle of the chasm, fighting some ranged enemies on some bridges and cliffs, while being safe on others. The bridges will be at different elevations too, so as to have unique verticality to the level and give players both advantages and disadvantages at times against the ranged enemies, as well as moving both player and enemy fronts upwards or downwards. Something Lara Croft-esque in design for the chasm. 
 
 # 5. Fortified Ruins
 
@@ -46,6 +48,6 @@ This is when the player is introduced to the second type of melee enemy, the dea
 # 7. Satanic Inner Sanctum
 
 ## Narrative:
-
+As you finally have the key from the ruins that had been filled with demonic monsters and followers, you reach the the ruin like structure in the middle of the chasm, and a bit towards the back of it when you first entered. You open the door with your newly acquired key, and as the door opens you see it. A long corridor, red as blood, torture machines and lava vats lining its sides, with corpses of the slain priests who took their final stand in the fortified ruins. As you move along you notice a chamber as you ascend. You enter it and then notice it has a stair way that goes down and deep, and that some parts have collapsed downwards, making re-ascension impossible. As you go down, you find it all the way at the bottom. A large room, with a large monster in it, screaming that it is the head priest and will kill you and take your soul. Now, you must fight the priest, who from you previous finding in the ruins, have shown he had made a deal with satanic monsters in order to gain power, at the expense of his mortal form and the lives of his fellow religious practitioners. 
 ## Gameplay:
 
