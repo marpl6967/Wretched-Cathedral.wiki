@@ -1,6 +1,29 @@
 On this page, you will find topdown maps and player walkthroughs for two areas of my level, the Wretched Cathedral. Steps for the walkthrough are labeled by bright purple numbers, correlating with the steps listed below the image of the area topdown map.
 
+Key Visuals Meaning:
+
+* Black: Wall
+
+* Grey: Obstacles
+
+* Brown: Ramp
+
+* Orange: Stairs
+
+* Plus: Up In Elevation
+
+* Minus: Down In Elevation
+
+* Green Circle: Switch
+
+* Yellow Triangle: Door
+
+* Green 3D-ish Square: Button You Have To Shoot
+
+
 # Area 2: The Cathedral:
+
+![Area 2](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(161).png)
 
 ## Walkthrough Of the Cathedral Section:
 
@@ -25,6 +48,8 @@ On this page, you will find topdown maps and player walkthroughs for two areas o
 10. Player Exits Cathedral, Enters Cathedral Tunnel Area.
 
 # Area 5: Fortified Ruins:
+
+![Area 5](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(162).png)
 
 ## Walkthrough Of the Fortified Ruins Section:
 
