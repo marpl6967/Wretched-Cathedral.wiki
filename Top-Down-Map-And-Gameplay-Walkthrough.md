@@ -20,7 +20,7 @@ On this page, you will find topdown maps and player walkthroughs for two areas o
 
 8. Player Flicks Switch, Doors Open To Reveal More Monsters, Also Open Part Of Door Again.
 
-9. Player Flicks Other Switch, Door Open And Ore Monsters Come Out.
+9. Player Flicks Other Switch, Door Open And More Monsters Come Out.
 
 10. Player Exits Cathedral, Enters Cathedral Tunnel Area.
 
@@ -40,7 +40,7 @@ On this page, you will find topdown maps and player walkthroughs for two areas o
 
 6. Player Encounters A Hallway, As They Move In, Doors Will Open, And A Bunch Of Enemies Will Attack Them In This Narrow Space, Player Must Kill These Enemies. Afterwards Player Will Notice Another Locked Door, And See The Room That Opened Up As They Entered Has The Switch. Player Flicks The Switch, No Monster Show Up, To Mix Things Up, But Door Opens And Player Can Move On To Next Section.
 
-7. Player Climbs Up Stairs, Enters Into Big Arena Where There Will Be A Dorr That Closes Behind Them. A Heavy Enemy And A Bunch Of Others Will Come In And Attack. Player Kills Them, Finds Switch In One Of Their Rooms, Opens Up Other Door That Was Locked, Exits Fortified Ruins.
+7. Player Climbs Up Stairs, Enters Into Big Arena Where There Will Be A Door That Closes Behind Them. A Heavy Enemy And A Bunch Of Others Will Come In And Attack. Player Kills Them, Finds Switch In One Of Their Rooms, Opens Up Other Door That Was Locked, Exits Fortified Ruins.
 
 8. Player Enters Balcony Overlooking And Leading Down To Area 4. Player Sees Key To Open Door To Area 6. Player Collects Key And Heads Down To Area 4. As They Head Down, Walls Open Up And Enemies Pile On In To Attack Player. Player Defeats Them And Moves On To Area 6.
  
