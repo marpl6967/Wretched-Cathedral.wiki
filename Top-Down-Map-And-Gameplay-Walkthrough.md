@@ -20,6 +20,10 @@ Key Visuals Meaning:
 
 * Green 3D-ish Square: Button You Have To Shoot
 
+* Diamond: End/Start Point, Based On Number, Start Number Is The Start Of Area, Last Number End Of Area
+
+* Pink Circle: Potential Secret Area, May Change
+
 
 # Area 2: The Cathedral:
 
