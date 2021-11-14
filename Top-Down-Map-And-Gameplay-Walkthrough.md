@@ -28,19 +28,19 @@ On this page, you will find topdown maps and player walkthroughs for two areas o
 
 ## Walkthrough Of the Fortified Ruins Section:
 
-1.
+1. Player Enters Fortified Ruins Area, Proceeds Forwards, Encountering Surprise Ambush Encounters
 
-2.
+2. Player Sees Locked Door. Form Previous Areas, Player Is Primed To Start Searching And Exploring For A Switch To Open The Door, Go To Other Area To Find Key
 
-3.
+3. Player Finds And Flicks Switch, Sees That It Does Not Open The Main Door They Want To Open, But Another Door With A Monster, Player Backtracks, As Well As Fighting New Monsters The Switch Has Opened To In The Back Tracked Area.
 
-4.
+4. Player Fights Monsters In Newly Opened Room, Sees New Switch, Flicks It, And Sees That Main Goal Of Original Door Has Opened, And Even More Monster's Have Appeared. Player Fights Them And Moves On To Next Section.
 
-5.
+5. Player Enters New Room. Sees Locked Door. This Time, Add In Switches That Need To Be Shot. Have Lighting Or Something Change With Each Shot, Maybe A Way To Get To New Switches To Shoot. On Last Switch Shot, The Door Will Open, And A couple Of Really Tough Enemies Will Appear, Surprising The Player In Difficulty And How They Block The Newly Opened Way. Player Will Then Fight Enemies, Then Move On To Next Section.
 
-6.
+6. Player Encounters A Hallway, As They Move In, Doors Will Open, And A Bunch Of Enemies Will Attack Them In This Narrow Space, Player Must Kill These Enemies. Afterwards Player Will Notice Another Locked Door, And See The Room That Opened Up As They Entered Has The Switch. Player Flicks The Switch, No Monster Show Up, To Mix Things Up, But Door Opens And Player Can Move On To Next Section.
 
-7.
+7. Player Climbs Up Stairs, Enters Into Big Arena Where There Will Be A Dorr That Closes Behind Them. A Heavy Enemy And A Bunch Of Others Will Come In And Attack. Player Kills Them, Finds Switch In One Of Their Rooms, Opens Up Other Door That Was Locked, Exits Fortified Ruins.
 
-8.
+8. Player Enters Balcony Overlooking And Leading Down To Area 4. Player Sees Key To Open Door To Area 6. Player Collects Key And Heads Down To Area 4. As They Head Down, Walls Open Up And Enemies Pile On In To Attack Player. Player Defeats Them And Moves On To Area 6.
  
