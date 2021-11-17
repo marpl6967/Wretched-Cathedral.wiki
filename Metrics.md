@@ -2,7 +2,7 @@ These Are The Following Metrics That Have Been Found And Will Be Used When Desig
 
 # Measurements
 
-*** Max Height For Full Cover: **2-4 Units Tall And Wide
+* _Max Height For Full Cover:_ 2-4 Units Tall And Wide
 * Min Path Width: 8 Quake Units
 * Hallway Length: 18-24 Quake units
 * Stairstep Height: 1 Quake Unit 
