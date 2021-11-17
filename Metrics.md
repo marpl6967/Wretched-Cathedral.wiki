@@ -12,5 +12,5 @@ These Are The Following Metrics That Have Been Found And Will Be Used When Desig
 * _How tall are ceilings in a basic hallway / room:_ 12 Quake units
 * _Average path width:_ 14 units
 * _Doorway Height:_ 8 Units
-* _Farthest Jump:_10-12 Quake Units Far
-* _Easy Jump:_5-8 Quake Units Far
+* _Farthest Jump:_ 10-12 Quake Units Far
+* _Easy Jump:_ 5-8 Quake Units Far
