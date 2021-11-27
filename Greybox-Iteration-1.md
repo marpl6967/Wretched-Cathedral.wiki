@@ -25,3 +25,7 @@ This room has it all, the colors, the texturing, the layout that shows goals, a 
 I could go on, but these screenshots encapsulate what I want in my level. Surprises, fun interactions, cool design and interesting structures to look at, and all that good stuff that just makes classic Quake levels fun, which is what U try to evoke with this map.
 
 # Video Walkthrough
+
+If those screenshots are not enough for you however, this link to a video on my level made by me should give you not only a better sense in real time on how the level feels, but also what my goals and choice were when conceptualizing the levels design.
+
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=dxBHYpmLbjM)](https://www.youtube.com/watch?v=xOgWpIAoNcM&t=4s)
