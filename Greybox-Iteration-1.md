@@ -4,10 +4,16 @@ When starting on my beginnings of the first half of my level, I decided to have 
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
 
+The overall outer design of the cathedral, notice the initial texture pallet, evokes a sense of regality and holiness.
+
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(186).png)
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/)
+Initial entrance to cathedral. Notice enemy looking away from you, good game design, but also the architecture, large, imposing, helps the theme and scale of the place.
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/)
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(188).png)
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/)
+Door structure and statue texture help hammer home the idea of this place and initial first couple areas within the level.
+
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(189).png)
+
+The tiling of the floor and the blue work with one another and continue to help the design evoke the idea of a religious building.
