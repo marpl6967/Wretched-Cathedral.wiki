@@ -17,3 +17,11 @@ Door structure and statue texture help hammer home the idea of this place and in
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(189).png)
 
 The tiling of the floor and the blue work with one another and continue to help the design evoke the idea of a religious building.
+
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(192).png)
+
+This room has it all, the colors, the texturing, the layout that shows goals, a surprise encounter, something to get the player closer into the room ( the weapon and ammo), and a secret room right there that savvy players will and probably can figure out how to open.
+
+I could go on, but these screenshots encapsulate what I want in my level. Surprises, fun interactions, cool design and interesting structures to look at, and all that good stuff that just makes classic Quake levels fun, which is what U try to evoke with this map.
+
+# Video Walkthrough
