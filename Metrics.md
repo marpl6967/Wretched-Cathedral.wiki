@@ -14,3 +14,9 @@ These Are The Following Metrics That Have Been Found And Will Be Used When Desig
 * _Doorway Height:_ **8 Units**
 * _Farthest Jump:_ **10-12 Quake Units Far**
 * _Easy Jump:_ **5-8 Quake Units Far**
+
+# Examples Of Metrics Used In-Game
+
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(192).png)
+
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(198).png)
