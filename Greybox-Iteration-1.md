@@ -28,4 +28,4 @@ I could go on, but these screenshots encapsulate what I want in my level. Surpri
 
 If those screenshots are not enough for you however, this link to a video on my level made by me should give you not only a better sense in real time on how the level feels, but also what my goals and choice were when conceptualizing the levels design.
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=dxBHYpmLbjM)](https://www.youtube.com/watch?v=xOgWpIAoNcM&t=4s)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=xOgWpIAoNcM&t=4s)](https://www.youtube.com/watch?v=xOgWpIAoNcM&t=4s)
