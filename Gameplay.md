@@ -12,6 +12,10 @@ _**4. Have the environment itself play a role in the player experience, such as 
 
 _**5. Have the level stick to its theme.**_
 
+There are many more principles and small things that went into the design, such as cover, player movement, enemy A.I and all that, but these were the principles and ideas I focused on.
+
+### Personal Achievement's/Struggles With Level
+
 Of course, over the course of the level, things in the space that I had originally imagined in my head had to be adjusted to fit in with these ideas.
 Some things that I had originally designed stayed the same and were things I was really proud of, such as the church interior and the tunnel area in the back of the church, which all fit into my design principles above. These can be seen here:
 
