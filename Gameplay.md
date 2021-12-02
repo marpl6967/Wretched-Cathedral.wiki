@@ -33,10 +33,12 @@ However, as mentioned, there were certain struggles with the level, such as maki
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
 
-Each of these while challenging and province irksome or tedious to make right in the moment are all still cool and fit within my main principles I tried to follow, so although challenging, I still am proud that I did it. Some areas I even had to condense down even further, like the tunnel area right before the chasm, which happened due to the level starting to get a bit bloated in size:
+Each of these areas or designs were challenging and province irksome or tedious to make right and feel good for the player in the moment are all still cool and fit within my main principles I tried to follow, so although challenging, I still am proud that I did it. Some areas I even had to condense down even further, like the tunnel area right before the chasm, which happened due to the level starting to get a bit bloated in size:
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
 
 In the end though, I feel these changes were natural and for the best, as the level would have a bad feel if all these challenges and issues did not force me to make and keep in mind all the things in the level. It was necessary, and I am proud of what I made.
 
 # Walkthrough Video:
+
+If all the written stuff is not for you though, I also have a thumbnail you can click to view a video walkthrough of some of the level, so you can see the design, interactions, experience, and overall feel of the level in a gameplay scenario:
