@@ -43,4 +43,4 @@ In the end though, I feel these changes were natural and for the best, as the le
 
 If all the written stuff is not for you though, I also have a thumbnail you can click to view a video walkthrough of some of the level, so you can see the design, interactions, experience, and overall feel of the level in a gameplay scenario:
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=xOgWpIAoNcM&t=4s)](https://www.youtube.com/watch?v=xOgWpIAoNcM&t=4s)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=vnOTAzDvhcI)](https://www.youtube.com/watch?v=vnOTAzDvhcI)
