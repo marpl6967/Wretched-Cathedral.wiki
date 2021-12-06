@@ -27,15 +27,17 @@ However, as mentioned, there were certain struggles with the level, such as maki
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(210).png)
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(211).png)
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(212).png)
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(213).png)
 
 Each of these areas or designs were challenging and province irksome or tedious to make right and feel good for the player in the moment are all still cool and fit within my main principles I tried to follow, so although challenging, I still am proud that I did it. Some areas I even had to condense down even further, like the tunnel area right before the chasm, which happened due to the level starting to get a bit bloated in size:
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(208).png)
+
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(209).png)
 
 In the end though, I feel these changes were natural and for the best, as the level would have a bad feel if all these challenges and issues did not force me to make and keep in mind all the things in the level. It was necessary, and I am proud of what I made.
 
