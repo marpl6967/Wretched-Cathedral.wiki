@@ -19,13 +19,13 @@ There are many more principles and small things that went into the design, such 
 Of course, over the course of the level, things in the space that I had originally imagined in my head had to be adjusted to fit in with these ideas.
 Some things that I had originally designed stayed the same and were things I was really proud of, such as the church interior and the tunnel area in the back of the church, which all fit into my design principles above. These can be seen here:
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(206).png)
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(207).png)
 
 However, as mentioned, there were certain struggles with the level, such as making the chasm area seem cave like, adjusting the church's roof, making certain doors or bridges, enemy ambushes or surprise encounters, etc... These can all be seen here:
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(210).png)
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(185).png)
 
