@@ -1,8 +1,8 @@
-#Textures Overview:
+# Textures Overview:
 
-##Textures In-Depth
+## Textures In-Depth
 
-#Lighting Overview
+# Lighting Overview
 
 ## Lighting In-Depth
 
