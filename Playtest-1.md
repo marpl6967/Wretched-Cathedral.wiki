@@ -7,3 +7,6 @@ I ended up playtesting with a bunch of my peers on my levels current iteration. 
 
 
 ### Main Takeaways 
+
+* Adjust encounters and pickups for decrease in difficulty
+* Improve textures and ease of understanding on where to go at times
