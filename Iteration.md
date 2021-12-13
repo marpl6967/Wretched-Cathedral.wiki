@@ -6,7 +6,7 @@ After tweaking things around a bit, following the advice given to me by my first
 # Specific Changes
 Here are just a few of the critiques they gave me that I changed:
 
-1.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(224).png)
+1.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(225).png)
 
 2.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(226).png)
 
@@ -14,7 +14,7 @@ Here are just a few of the critiques they gave me that I changed:
 
 I also added a few changes of my own into the level as well, just because I felt like It:
 
-1.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(225).png)
+1.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(224).png)
 
 2.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(227).png)
 
