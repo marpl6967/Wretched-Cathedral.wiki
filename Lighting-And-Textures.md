@@ -8,4 +8,13 @@ of the nature of the level and its flow, but everything else like being able to 
 ## Lighting/Texture In-Depth
 Some screenshots showing of both textures and lighting in the level:
 
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(220).png)
+
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(221).png)
+
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(223).png)
+
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(224).png)
+
+
 
