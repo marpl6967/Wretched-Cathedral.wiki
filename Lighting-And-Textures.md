@@ -12,9 +12,9 @@ Some screenshots showing of both textures and lighting in the level:
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(221).png)
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(223).png)
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(222).png)
 
-![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(224).png)
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(223).png)
 
 
 
