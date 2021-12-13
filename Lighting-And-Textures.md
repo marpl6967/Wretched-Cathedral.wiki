@@ -16,5 +16,7 @@ Some screenshots showing of both textures and lighting in the level:
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(223).png)
 
+Overall, based on the images, using both textures and lighting, I wanted to go for a very religious, yet imposing feel to each part of the level, while also making it feel ancient, and a part of the world, which I feel from the lighting, and the texture use, gets that feeling across very well. Whether the section feel normal, ancient and cave like, or straight up hellish looking like that final photo, the textures and lighting work in tandem to evoke that theme and setting of the level.
+
 
 
