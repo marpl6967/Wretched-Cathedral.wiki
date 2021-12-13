@@ -8,6 +8,8 @@ Here are just a few of the critiques they gave me that I changed:
 
 1.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(225).png)
 
+A room or section with lack of pickups while facing an encounter.
+
 2.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(226).png)
 
 3.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(228).png)
