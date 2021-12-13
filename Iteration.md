@@ -12,6 +12,13 @@ Here are just a few of the critiques they gave me that I changed:
 
 3.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(228).png)
 
+## Issues
+
+In these screenshots, I was getting a lot of feedback on issues with interactions, some architectural designs, and a lack of direction in the level.
+In each of these screenshots, you can see a clear issue with the area, each showing an issue bases of the listed issues previously stated.
+
+# Fixed Changes
+
 I also added a few changes of my own into the level as well, just because I felt like It:
 
 1.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(224).png)
@@ -19,5 +26,9 @@ I also added a few changes of my own into the level as well, just because I felt
 2.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(227).png)
 
 3.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(229).png)
+
+## Fixed Issues
+
+Overall, the previous screenshots fix the previous issues, architecture has been fixed, more pickups have been added, and triggers have been placed to give the player a message knowing what area leads to where, and or what places need items to progress.
 
 Overall, I would say I adjusted these things accordingly and it has helped improve the level overall, and streamlined it, making the interactions way interesting and more interesting, the level less difficult, and improving the fun of the level as a whole.
