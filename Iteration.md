@@ -31,4 +31,6 @@ I also added a few changes of my own into the level as well, just because I felt
 
 Overall, the previous screenshots fix the previous issues, architecture has been fixed, more pickups have been added, and triggers have been placed to give the player a message knowing what area leads to where, and or what places need items to progress.
 
+# Final Thoughts
+
 Overall, I would say I adjusted these things accordingly and it has helped improve the level overall, and streamlined it, making the interactions way interesting and more interesting, the level less difficult, and improving the fun of the level as a whole.
