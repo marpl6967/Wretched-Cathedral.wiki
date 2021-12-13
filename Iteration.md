@@ -12,7 +12,11 @@ A room or section with lack of pickups while facing an encounter.
 
 2.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(226).png)
 
+Stairs that are hard and too tall, making them hard to work on
+
 3.) ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(228).png)
+
+Door that is where a player needs to go after clearing area 6, but are not told that this is where they need to go after clearing area 6, too large a scope of the area.
 
 ## Issues
 
