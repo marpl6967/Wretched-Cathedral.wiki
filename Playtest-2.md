@@ -19,7 +19,7 @@ During this time, we underwent another playtesting round with my peers, and afte
 *******
 
 
-_**Sidenote: The First Graph Is Supposed To Say Playtest 1, Please Excuse The Error! Spreadsheets Was Being Weird.**_
+_**Side Note: The First Graph Is Supposed To Say Playtest 1, Please Excuse The Error! Spreadsheets Was Being Weird.**_
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(241).png)
 
@@ -33,4 +33,5 @@ These were some of the main takeaways I got from the data for Playtest 2, which 
 * Improve some of the terrain in the level.
 * Tweak enemy amounts or spacing in some areas of fighting.
 
-# Iteration Ideas For My Map Based On The Data****
+# Iteration Ideas For My Map Based On The Data
+Honestly, everyone really liked my level, and although the data may not show it, everyone said its near close to being perfect, it just had these collective small issues that need tweaking. I can just adjust some of the terrain that was off, reduce or increase some of the enemies in an area based on what I saw from the playtester's gameplay, make different ways to open doors, like killing enemies to open up the doors, and just fix lighting so its easier to see things like enemies or buttons in areas. All very easy to do and put in.
