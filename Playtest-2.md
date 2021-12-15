@@ -8,6 +8,10 @@ During this time, we underwent another playtesting round with my peers, and afte
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(240).png)
 
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(241).png)
+
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(242).png)
+
 # Takeaways From The Data
 
 # Iteration Ideas For My Map Based On The Data
