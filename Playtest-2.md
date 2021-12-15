@@ -4,9 +4,13 @@ During this time, we underwent another playtesting round with my peers, and afte
 
 # Visualized Data From Playtest 1 To 2
 
+## Question 1 Visualized Data
+
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(239).png)
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(240).png)
+
+## Question 6 Visualized Data
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(241).png)
 
