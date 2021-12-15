@@ -9,12 +9,15 @@ During this time, we underwent another playtesting round with my peers, and afte
 **Question: Layout: landmarks, platforming difficulty and path traversal. Do you understand where to go next or where you are in the map? Is there adequate cover and routes for flanking? Do enemies have the correct space to function correctly?**
 *******
 
-
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(239).png)
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(240).png)
 
 ## Question 6 Visualized Data
+
+Question: Any other aspects that would fit the level even better thematically and mechanically? Architecture, encounters, etc?
+***
+
 
 _**Sidenote: The First Graph Is Supposed To Say Playtest 1, Please Excuse The Error! Spreadsheets Was Being Weird.**_
 
@@ -24,4 +27,4 @@ _**Sidenote: The First Graph Is Supposed To Say Playtest 1, Please Excuse The Er
 
 # Takeaways From The Data
 
-# Iteration Ideas For My Map Based On The Data
+# Iteration Ideas For My Map Based On The Data****
