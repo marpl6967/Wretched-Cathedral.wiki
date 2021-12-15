@@ -12,6 +12,8 @@ During this time, we underwent another playtesting round with my peers, and afte
 
 ## Question 6 Visualized Data
 
+_**Sidenote: The First Graph Is Supposed To Say Playtest 1, Please Excuse The Error! Spreadsheets Was Being Weird.**_
+
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(241).png)
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(242).png)
