@@ -6,6 +6,10 @@ During this time, we underwent another playtesting round with my peers, and afte
 
 ## Question 1 Visualized Data
 
+Question: Layout: landmarks, platforming difficulty and path traversal. Do you understand where to go next or where you are in the map? Is there adequate cover and routes for flanking? Do enemies have the correct space to function correctly?
+***
+
+
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(239).png)
 
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(240).png)
