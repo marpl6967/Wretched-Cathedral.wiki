@@ -1,1 +1,1 @@
-Welcome to the Single-Player-Proto wiki!
+Welcome to the Wretched Cathedral wiki!
