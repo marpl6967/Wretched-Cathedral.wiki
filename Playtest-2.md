@@ -4,6 +4,10 @@ During this time, we underwent another playtesting round with my peers, and afte
 
 # Visualized Data From Playtest 1 To 2
 
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(239).png)
+
+![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(240).png)
+
 # Takeaways From The Data
 
 # Iteration Ideas For My Map Based On The Data
