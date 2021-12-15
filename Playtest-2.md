@@ -15,8 +15,8 @@ During this time, we underwent another playtesting round with my peers, and afte
 
 ## Question 6 Visualized Data
 
-Question: Any other aspects that would fit the level even better thematically and mechanically? Architecture, encounters, etc?
-***
+**Question: Any other aspects that would fit the level even better thematically and mechanically? Architecture, encounters, etc?**
+*******
 
 
 _**Sidenote: The First Graph Is Supposed To Say Playtest 1, Please Excuse The Error! Spreadsheets Was Being Weird.**_
