@@ -26,5 +26,11 @@ _**Sidenote: The First Graph Is Supposed To Say Playtest 1, Please Excuse The Er
 ![Archit](https://github.com/marpl6967/Single-Player-Proto/blob/main/Screenshot%20(242).png)
 
 # Takeaways From The Data
+These were some of the main takeaways I got from the data for Playtest 2, which was a lot more than playtest 2, as I could now compare what I had from both:
+
+* Improve and fix lighting in the level.
+* Change up buttons in the level so there are other ways of progression, also let player know what the button they opened did.
+* Improve some of the terrain in the level.
+* Tweak enemy amounts or spacing in some areas of fighting.
 
 # Iteration Ideas For My Map Based On The Data****
