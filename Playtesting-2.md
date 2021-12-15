@@ -3,3 +3,7 @@
 During this time, we underwent another playtesting round with my peers, and after some significant updates to my level, and doing the actual testing, I managed to get some solid feedback on my level, seeing what improved, and what still needed fixes to it. I got a generally positive feedback from this round of playtesting too, so its safe to say that my level is reaching the zenith of its completion as well.
 
 # Visualized Data From Playtest 1 To 2
+
+# Takeaways From The Data
+
+# Iteration Ideas For My Map Based On The Data
