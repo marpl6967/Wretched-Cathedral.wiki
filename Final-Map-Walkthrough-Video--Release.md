@@ -4,7 +4,7 @@ Wretched Cathedral is now available to anyone who wishes to play out! It is out 
 
 Video included as well for a bit more of an in-depth look:
 
- [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_8IyXS2vs6Kc)](https://www.youtube.com/watch?v=8IyXS2vs6Kc)
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=AfoAV_7lWkM)](https://www.youtube.com/watch?v=AfoAV_7lWkM)
 
 ## Feedback
 I would love to hear any feedback you have on the level. Have fun, and good luck fighting your your way through this decrepit and demonically overrun holy building. If there are any issues, bugs, or thing that needs to be fixed in the level, you can email me at marcpol545@gmail.com.
