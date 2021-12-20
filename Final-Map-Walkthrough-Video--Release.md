@@ -7,4 +7,4 @@ Video included as well for a bit more of an in-depth look:
  [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_8IyXS2vs6Kc)](https://www.youtube.com/watch?v=8IyXS2vs6Kc)
 
 ## Feedback
-I would love to hear any feedback you have on the level. Have fun, and good luck fighting your friends and enemies to the death in this ancient yet technologically impressive building. If there are any issues, bugs, or thing that needs to be fixed in the level, you can email me at marcpol545@gmail.com.
+I would love to hear any feedback you have on the level. Have fun, and good luck fighting your your way through this decrepit and demonically overrun holy building. If there are any issues, bugs, or thing that needs to be fixed in the level, you can email me at marcpol545@gmail.com.
